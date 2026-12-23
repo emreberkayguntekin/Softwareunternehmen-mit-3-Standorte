@@ -20,7 +20,7 @@ Für die Ausarbeitung von **Teil A** werden individuelle Parameter verwendet:
 
 ---
 
-## Überblick zu Szenario 2 (Teil B – 50 Punkte)
+## Überblick zu Szenario 2 
 
 - **Geografische Standorte:** Zentrale Istanbul + Filiale Ankara (A) + Filiale Izmir (B) über ein **Dreiecks-WAN** (inkl. WAN-/ISP-Backbone mit mindestens 2 Routern)
 - **Benutzerrollen:** Geschäftsführung/Admin, Mitarbeitende, Filialleitung (getrennte VLANs/Subnetze sowie 3 Geräte-Admin-Berechtigungsstufen)
