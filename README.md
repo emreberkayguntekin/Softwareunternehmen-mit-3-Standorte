@@ -65,6 +65,7 @@ Für die Ausarbeitung von **Teil A** werden individuelle Parameter verwendet:
 - [ ] 20+ Pings, `tracert`-Ausgaben und `Simulation-Mode`-Belege sind hinterlegt
 - [ ] Aufgabenverteilung innerhalb der Gruppe ist klar dokumentiert
 
+```text
 Softwareunternehmen-mit-3-Standorte/
 ├── README.md
 ├── .gitignore
@@ -102,6 +103,6 @@ Softwareunternehmen-mit-3-Standorte/
 │       └── simulation-video-link.md
 └── 04_Simulationsvideo/
     └── demo-proof.mp4
-
+```
 
 
