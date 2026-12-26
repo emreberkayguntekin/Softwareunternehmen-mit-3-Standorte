@@ -47,4 +47,4 @@ $$K = \left( \sum (\text{Matrikelnummer}_i \bmod 100) \right) \bmod 10 + 2$$
 ## 4. Zusammenfassung der Parameter
 
 * **$G$ (Gruppennummer):** `[4]`
-* **$K$ (Gruppen-Identifikationskonstante):** **$5$** *(Hinweis: $2 \le 5 \le 11$ ist erfüllt)*
+* **$K$ (Gruppen-Identifikationskonstante):** **$5$** 
