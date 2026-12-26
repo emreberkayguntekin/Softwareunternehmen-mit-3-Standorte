@@ -36,12 +36,12 @@ Für die Ausarbeitung von **Teil A** werden individuelle Parameter verwendet:
 
 ## Pflichtbestandteile (4 Materialien)
 
-| Nr. | Bestandteil | Pfad im Repository | Status |
+| Nr. | Bestandteil | Pfad im Repository |
 | :- | :--- | :--- | :---: |
-| 1 | **Teil A – 10 analytische Aufgaben & Lösungen** | `part-a-analytics/solutions-part-a.md` | [ ] |
-| 2 | **Technischer Projektbericht (PDF)** | `docs/report/INF209_GruppeX_Bericht.pdf` | [ ] |
-| 3 | **Simulationsdatei (`.pkt` / GNS3)** | `simulation/packet-tracer/inf209_scenario2_final.pkt` | [ ] |
-| 4 | **Funktionsnachweis-Video (`.mp4`)** | `media/demo-proof.mp4` (bzw. `simulation/evidence/simulation-video-link.md`) | [ ] |
+| 1 | **Teil A – 10 analytische Aufgaben & Lösungen** | `part-a-analytics/solutions-part-a.md` |
+| 2 | **Technischer Projektbericht (PDF)** | `docs/report/INF209_GruppeX_Bericht.pdf` |
+| 3 | **Simulationsdatei (`.pkt` / GNS3)** | `simulation/packet-tracer/inf209_scenario2_final.pkt` |
+| 4 | **Funktionsnachweis-Video (`.mp4`)** | `media/demo-proof.mp4` (bzw. `simulation/evidence/simulation-video-link.md`) |
 
 ---
 
