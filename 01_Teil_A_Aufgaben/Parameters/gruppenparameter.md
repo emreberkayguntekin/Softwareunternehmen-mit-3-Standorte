@@ -3,7 +3,7 @@
 ## Originalitätsregel (für Teil A)
 Jede Gruppe ist verpflichtet, durch die Verwendung unterschiedlicher numerischer Werte eigenständige Ergebnisse zu erzielen. Die folgenden zwei Parameter müssen berechnet und auf der ersten Seite des Berichts deutlich angegeben werden:
 
-* **$G$ (Gruppennummer):** Die der Gruppe vom Dozenten zugewiesene Nummer ($G = 1, 2, 3, \dots$). *(Zugewiesene Gruppennummer: $G = 4$)*
+* **$G$ (Gruppennummer):** Die der Gruppe vom Dozenten zugewiesene Nummer ($G = 1, 2, 3, \dots$). *(4)*
 * **$K$ (Gruppen-Identifikationskonstante):** Der Modulo 10 der Summe der *letzten beiden Ziffern* aller Matrikelnummern der Gruppenmitglieder $+ 2$ ($2 \le K \le 11$).
 
 ### Berechnungsformel
@@ -46,5 +46,5 @@ $$K = \left( \sum (\text{Matrikelnummer}_i \bmod 100) \right) \bmod 10 + 2$$
 
 ## 4. Zusammenfassung der Parameter
 
-* **$G$ (Gruppennummer):** **$4$**
+* **$G$ (Gruppennummer):** `[4]`
 * **$K$ (Gruppen-Identifikationskonstante):** **$5$** *(Hinweis: $2 \le 5 \le 11$ ist erfüllt)*
