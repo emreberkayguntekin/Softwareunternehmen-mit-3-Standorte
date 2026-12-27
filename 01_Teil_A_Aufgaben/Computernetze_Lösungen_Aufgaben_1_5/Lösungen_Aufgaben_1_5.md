@@ -11,8 +11,6 @@ Gruppennummer $G = 4$
 
 Gruppenkonstante $K = ((28 + 38 + 31 + 47 + 69) \bmod 10) + 2 = (213 \bmod 10) + 2 = 5$
 
-*(Konvention: $1 \; \text{M} = 10^{6}$ und $1 \; \text{K} = 10^{3}$)*
-
 ## AUFGABE 1
 
 - Glasfaserleitung $L = (1000 + 1000) \; \text{km}= 2000 \; \text{km} = 2 \cdot 10^{6} \; \text{m}$
