@@ -48,7 +48,7 @@ Zusätzlich umfasst **Teil A** die vollständigen, schrittweisen Lösungen aller
 ## 🏗️ Animierte Dreiecks-WAN-Topologie
 
 <div align="center">
-  <img src="assets/wan_topology.gif" alt="Animierte Dreiecks-WAN-Topologie (Istanbul, Ankara, Izmir)" width="100%" />
+    <img src="assets/wan_topology.svg" alt="Animierte Dreiecks-WAN-Topologie (Istanbul, Ankara, Izmir)" width="100%" />
 </div>
 
 ### Geräte- und IP-Übersicht
