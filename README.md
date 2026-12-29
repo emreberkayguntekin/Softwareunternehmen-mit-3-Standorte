@@ -1,22 +1,22 @@
 <div align="center">
 
-<!-- Animierter Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3347,100:0284c7&height=170&section=header&text=Softwareunternehmen%20mit%203%20Standorten&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=INF%20209%20%E2%80%93%20Rechnernetze%20%7C%20Gruppe%204%20(G%3D4%2C%20K%3D5)&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3347,100:0284c7&height=170&section=header&text=Softwareunternehmen%20mit%203%20Standorten&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=INF%20209%20%E2%80%93%20Rechnernetze%20%7C%20Gruppe%204%20(G%3D4%2C%20K%3D5)&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
 
-<!-- Animierte Unterzeile -->
 <a href="https://github.com/emreberkayguntekin/Softwareunternehmen-mit-3-Standorte">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Zentrale+Istanbul+%E2%86%94+Filiale+Ankara+%E2%86%94+Filiale+Izmir;Dreiecks-WAN+%7C+VLAN+10%2F20%2F30+%7C+SSHv2+(Level+1%2F5%2F15);Port+Security+(SecureSticky%2C+0+Violations)+%7C+Extended+ACL" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Zentrale+Istanbul+%E2%86%94+Filiale+Ankara+%E2%86%94+Filiale+Izmir;Dreiecks-WAN+%7C+VLAN+10%2F20%2F30+%7C+SSHv2+(Level+1%2F5%2F15);Port+Security+(SecureSticky%2C+0+Violations)+%7C+Extended+ACL" alt="Typing Animation" />
 </a>
 
-<br />
+<p>
+  <img src="https://img.shields.io/badge/Modul-INF%20209%20Rechnernetze-1f3347?style=for-the-badge" alt="Modul" />
+  <img src="https://img.shields.io/badge/Gruppe-4%20(G%3D4%2C%20K%3D5)-2563eb?style=for-the-badge" alt="Gruppe" />
+  <img src="https://img.shields.io/badge/Szenario-2%20%7C%203%20Standorte-0f766e?style=for-the-badge" alt="Szenario" />
+  <img src="https://img.shields.io/badge/Simulation-Cisco%20Packet%20Tracer-0284c7?style=for-the-badge" alt="Simulation" />
+</p>
 
-[https://img.shields.io/badge/Modul-INF%20209%20Rechnernetze-1f3347?style=for-the-badge]
-[https://img.shields.io/badge/Gruppe-4%20(G%3D4%2C%20K%3D5]-2563eb?style=for-the-badge)
-[https://img.shields.io/badge/Szenario-2%20%7C%203%20Standorte-0f766e?style=for-the-badge]
-[https://img.shields.io/badge/Simulation-Cisco%20Packet%20Tracer-0284c7?style=for-the-badge]
-
-**Türkisch-Deutsche Universität (TAÜ) · Technische Fakultät · Fachbereich Technische Informatik**  
-**Dozent:** Prof. Dr. Murat BEKEN · **Abgabe:** 30.12.2026 (10:00–11:00 Uhr, Raum C 305)
+<p>
+  <b>Türkisch-Deutsche Universität (TAÜ) · Technische Fakultät · Fachbereich Technische Informatik</b><br />
+  <b>Dozent:</b> Prof. Dr. Murat BEKEN · <b>Abgabe:</b> 30.12.2026 (10:00–11:00 Uhr, Raum C 305)
+</p>
 
 </div>
 
@@ -147,6 +147,6 @@ Softwareunternehmen-mit-3-Standorte/
 
 <sub>INF 209 – Rechnernetze · Türkisch-Deutsche Universität · Gruppe 4 (2026)</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1f3347,100:0d1117&height=90&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1f3347,100:0d1117&height=90&section=footer" width="100%" alt="Footer Banner" />
 
 </div>
