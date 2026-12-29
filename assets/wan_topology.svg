@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="100%" height="100%" role="img" aria-label="INF 209 Dreiecks-WAN Architektur">
+  <defs>
+    <style>
+      .title { font: 700 26px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f0f6fc; letter-spacing: 0.6px; }
+      .sub { font: 400 14.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .node-title { font: 700 18.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .node-ip { font: 700 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .node-meta { font: 400 12.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #94a3b8; }
+      .pkt-label { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .footer-txt { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .link-lbl { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #64748b; }
+
+      .pulse-ring {
+        animation: pulseRing 2.6s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .delay-1 { animation-delay: 0.85s; }
+      .delay-2 { animation-delay: 1.7s; }
+
+      @keyframes pulseRing {
+        0%, 100% { opacity: 0.18; transform: scale(1); }
+        50% { opacity: 0.55; transform: scale(1.035); }
+      }
+
+      .dash-flow {
+        stroke-dasharray: 8 10;
+        animation: dashMove 1.4s linear infinite;
+      }
+      @keyframes dashMove {
+        to { stroke-dashoffset: -36; }
+      }
+    </style>
+
+    <!-- Exact Triangle WAN paths -->
+    <path id="p-ank-ist" d="M 260 368 L 600 164" />
+    <path id="p-ist-ank" d="M 600 164 L 260 368" />
+    <path id="p-izm-ist" d="M 940 368 L 600 164" />
+    <path id="p-ist-izm" d="M 600 164 L 940 368" />
+    <path id="p-ank-izm" d="M 260 368 L 940 368" />
+    <path id="p-izm-ank" d="M 940 368 L 260 368" />
+
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e293b" />
+    </pattern>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b111b" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="540" rx="14" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5" />
+  <rect width="1200" height="540" rx="14" fill="url(#dots)" opacity="0.85" />
+
+  <!-- Title -->
+  <text x="600" y="46" text-anchor="middle" class="title">INF 209 · DREIECKS-WAN ARCHITEKTUR</text>
+  <text x="600" y="72" text-anchor="middle" class="sub">Softwareunternehmen mit 3 Standorten  |  Gruppe 4 (G=4, K=5)  |  VLAN 10 / 20 / 30</text>
+
+  <!-- WAN Base Links -->
+  <g fill="none" stroke-linecap="round">
+    <line x1="260" y1="368" x2="600" y2="164" stroke="#1e3a5f" stroke-width="5" />
+    <line x1="600" y1="164" x2="940" y2="368" stroke="#1e3a5f" stroke-width="5" />
+    <line x1="260" y1="368" x2="940" y2="368" stroke="#164e4d" stroke-width="4.5" />
+
+    <!-- Animated flowing dashes -->
+    <line x1="260" y1="368" x2="600" y2="164" stroke="#38bdf8" stroke-width="1.6" opacity="0.45" class="dash-flow" />
+    <line x1="600" y1="164" x2="940" y2="368" stroke="#2dd4bf" stroke-width="1.6" opacity="0.45" class="dash-flow" />
+    <line x1="260" y1="368" x2="940" y2="368" stroke="#4ade80" stroke-width="1.4" opacity="0.38" class="dash-flow" />
+  </g>
+
+  <!-- Link labels -->
+  <text x="405" y="252" text-anchor="middle" class="link-lbl" transform="rotate(-31 405 252)">WAN-LINK 1</text>
+  <text x="795" y="252" text-anchor="middle" class="link-lbl" transform="rotate(31 795 252)">WAN-LINK 2</text>
+  <text x="600" y="388" text-anchor="middle" class="link-lbl">WAN-LINK 3 (REDUNDANZ)</text>
+
+  <!-- Moving Packets (60fps infinite vector animation) -->
+  <!-- SSH: Ankara -> Istanbul -->
+  <g filter="url(#glow)">
+    <circle r="7" fill="#38bdf8" stroke="#f8fafc" stroke-width="1.5" />
+    <rect x="-20" y="-26" width="40" height="16" rx="4" fill="#0d1117" stroke="#38bdf8" stroke-width="1.2" />
+    <text x="0" y="-14.5" text-anchor="middle" class="pkt-label" fill="#38bdf8">SSH</text>
+    <animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#p-ank-ist" /></animateMotion>
+  </g>
+
+  <!-- ICMP: Istanbul -> Ankara -->
+  <g filter="url(#glow)">
+    <circle r="7" fill="#4ade80" stroke="#f8fafc" stroke-width="1.5" />
+    <rect x="-22" y="-26" width="44" height="16" rx="4" fill="#0d1117" stroke="#4ade80" stroke-width="1.2" />
+    <text x="0" y="-14.5" text-anchor="middle" class="pkt-label" fill="#4ade80">ICMP</text>
+    <animateMotion dur="3.4s" begin="1.7s" repeatCount="indefinite"><mpath href="#p-ist-ank" /></animateMotion>
+  </g>
+
+  <!-- ACL: Izmir -> Istanbul -->
+  <g filter="url(#glow)">
+    <circle r="7" fill="#2dd4bf" stroke="#f8fafc" stroke-width="1.5" />
+    <rect x="-20" y="-26" width="40" height="16" rx="4" fill="#0d1117" stroke="#2dd4bf" stroke-width="1.2" />
+    <text x="0" y="-14.5" text-anchor="middle" class="pkt-label" fill="#2dd4bf">ACL</text>
+    <animateMotion dur="3.6s" begin="0.8s" repeatCount="indefinite"><mpath href="#p-izm-ist" /></animateMotion>
+  </g>
+
+  <!-- ICMP: Istanbul -> Izmir -->
+  <g filter="url(#glow)">
+    <circle r="7" fill="#4ade80" stroke="#f8fafc" stroke-width="1.5" />
+    <rect x="-22" y="-26" width="44" height="16" rx="4" fill="#0d1117" stroke="#4ade80" stroke-width="1.2" />
+    <text x="0" y="-14.5" text-anchor="middle" class="pkt-label" fill="#4ade80">ICMP</text>
+    <animateMotion dur="3.6s" begin="2.5s" repeatCount="indefinite"><mpath href="#p-ist-izm" /></animateMotion>
+  </g>
+
+  <!-- WAN: Ankara <-> Izmir -->
+  <g filter="url(#glow)">
+    <circle r="7" fill="#fbbf24" stroke="#f8fafc" stroke-width="1.5" />
+    <rect x="-20" y="-26" width="40" height="16" rx="4" fill="#0d1117" stroke="#fbbf24" stroke-width="1.2" />
+    <text x="0" y="-14.5" text-anchor="middle" class="pkt-label" fill="#fbbf24">WAN</text>
+    <animateMotion dur="4.2s" repeatCount="indefinite"><mpath href="#p-ank-izm" /></animateMotion>
+  </g>
+  <g filter="url(#glow)">
+    <circle r="7" fill="#fbbf24" stroke="#f8fafc" stroke-width="1.5" />
+    <rect x="-20" y="-26" width="40" height="16" rx="4" fill="#0d1117" stroke="#fbbf24" stroke-width="1.2" />
+    <text x="0" y="-14.5" text-anchor="middle" class="pkt-label" fill="#fbbf24">WAN</text>
+    <animateMotion dur="4.2s" begin="2.1s" repeatCount="indefinite"><mpath href="#p-izm-ank" /></animateMotion>
+  </g>
+
+  <!-- Node: ISTANBUL (Zentrale) -->
+  <g transform="translate(450, 108)">
+    <rect x="-8" y="-8" width="316" height="128" rx="18" fill="none" stroke="#38bdf8" stroke-width="2" class="pulse-ring" />
+    <rect width="300" height="112" rx="12" fill="#161b22" stroke="#38bdf8" stroke-width="2.2" />
+    <rect x="18" y="10" width="264" height="4" rx="2" fill="#38bdf8" />
+    <text x="150" y="39" text-anchor="middle" class="node-title">ISTANBUL (Zentrale)</text>
+    <text x="150" y="64" text-anchor="middle" class="node-ip" fill="#38bdf8">Router: 10.30.0.161</text>
+    <text x="150" y="88" text-anchor="middle" class="node-meta">L3-SW1/2 (.130/.131) · ACC (.140)</text>
+  </g>
+
+  <!-- Node: ANKARA (Filiale A) -->
+  <g transform="translate(110, 312)">
+    <rect x="-8" y="-8" width="316" height="128" rx="18" fill="none" stroke="#2dd4bf" stroke-width="2" class="pulse-ring delay-1" />
+    <rect width="300" height="112" rx="12" fill="#161b22" stroke="#2dd4bf" stroke-width="2.2" />
+    <rect x="18" y="10" width="264" height="4" rx="2" fill="#2dd4bf" />
+    <text x="150" y="39" text-anchor="middle" class="node-title">ANKARA (Filiale A)</text>
+    <text x="150" y="64" text-anchor="middle" class="node-ip" fill="#2dd4bf">Router: 10.10.0.161</text>
+    <text x="150" y="88" text-anchor="middle" class="node-meta">L3-SW-ANK1 (.130) · ACC (.140)</text>
+  </g>
+
+  <!-- Node: IZMIR (Filiale B) -->
+  <g transform="translate(790, 312)">
+    <rect x="-8" y="-8" width="316" height="128" rx="18" fill="none" stroke="#4ade80" stroke-width="2" class="pulse-ring delay-2" />
+    <rect width="300" height="112" rx="12" fill="#161b22" stroke="#4ade80" stroke-width="2.2" />
+    <rect x="18" y="10" width="264" height="4" rx="2" fill="#4ade80" />
+    <text x="150" y="39" text-anchor="middle" class="node-title">IZMIR (Filiale B)</text>
+    <text x="150" y="64" text-anchor="middle" class="node-ip" fill="#4ade80">Router: 10.20.0.161</text>
+    <text x="150" y="88" text-anchor="middle" class="node-meta">L3-SW-IZMIR1 (.130) · ACC (.140)</text>
+  </g>
+
+  <!-- Footer Status Pill -->
+  <rect x="210" y="476" width="780" height="38" rx="19" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
+  <circle cx="238" cy="495" r="4.5" fill="#4ade80">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="606" y="499.5" text-anchor="middle" class="footer-txt">Port Security: SecureSticky (0 Violations)  ·  SSHv2: Level 15 / 5 / 1  ·  Extended ACL Active</text>
+</svg>
