@@ -116,19 +116,22 @@ Softwareunternehmen-mit-3-Standorte/
 │   └── Solutions/
 │       └── Computernetze_Aufgaben_1_10.ipynb   # Notebook mit Berechnungen
 ├── 02_Projektbericht/
-│   ├── addressing/                             # Adressierungs- & VLAN-Vorlagen
-│   └── security/                               # ACL- & SSH/AAA-Vorlagen
-└── 03_Simulation/
-    ├── projekt_bitti.pkt                       # Packet Tracer Projekt
-    ├── projekt_bitti2.pkt                      # Aktuelle Packet Tracer Datei
-    ├── Eskiler/                                # Frühere Zwischenstände
-    └── pingler/                                # CLI-Nachweise (Ping, ACL, Port Security, SSHv2)
-        ├── ankara/
-        ├── istanbul/
-        ├── izmir/
-        ├── extend-acl(pingler)/
-        ├── şehirler arası ping .png
-        └── şehirler arası ping1).png
+│   ├── INF209_Gruppe4_Projektbericht.pdf       # Finaler Projektbericht (PDF)
+│   └── security/                               # Sicherheits- & ACL-Vorlagen
+├── 03_Simulation/
+│   ├── projekt_bitti.pkt                       # Packet Tracer Projekt
+│   ├── projekt_bitti2.pkt                      # Aktuelle Packet Tracer Datei
+│   ├── Eskiler/                                # Frühere Zwischenstände
+│   └── pingler/                                # CLI-Nachweise (Ping, ACL, Port Security, SSHv2)
+│       ├── ankara/
+│       ├── istanbul/
+│       ├── izmir/
+│       ├── extend-acl(pingler)/
+│       ├── şehirler arası ping .png
+│       └── şehirler arası ping1).png
+└── GitHub Release (Tag: demo-proof.video)
+    └── demo-proof.mp4                          # Bildschirmaufnahme / Funktionsnachweis-Video
+
 ```
 
 ---
