@@ -116,7 +116,7 @@ Softwareunternehmen-mit-3-Standorte/
 │   └── Solutions/
 │       └── Computernetze_Aufgaben_1_10.ipynb   # Notebook mit Berechnungen
 ├── 02_Projektbericht/
-│   ├── INF209_Gruppe4_Projektbericht.pdf       # Finaler Projektbericht (PDF)
+│   └── INF209_Gruppe4_Projektbericht.pdf       # Finaler Projektbericht (PDF)
 ├── 03_Simulation/
 │   ├── projekt_bitti.pkt                       # Packet Tracer Projekt
 │   ├── projekt_bitti2.pkt                      # Aktuelle Packet Tracer Datei
